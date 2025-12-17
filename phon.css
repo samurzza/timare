@@ -1,0 +1,56 @@
+@media (min-width:320px) and (max-width:375px) {
+    .body img:not(.cont) {
+        position: absolute;
+        bottom: 0;
+        width: 130%;
+        height: 25%;
+    }
+
+    .body h2 {
+        margin: 15% auto 0px auto;
+        width: 326px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 8px;
+        font-size: larger;
+        text-align: center;
+    }
+
+    .body .time div {
+        font-size: x-large;
+        width: 69px;
+        height: 77px;
+        background-color: hsl(236, 21%, 26%);
+        color: hsl(345, 95%, 68%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        margin: 7px;
+    }
+
+    .span {
+        font-size: xx-small;
+        letter-spacing: 3px;
+        margin: 14px auto;
+        color: hsl(237, 18%, 59%);
+        text-align: center;
+    }
+
+    .body img:not(.cont) {
+        position: absolute;
+        bottom: 0;
+        width: 150%;
+        height: 25%;
+        left: -185px;
+    }
+
+    .par {
+        padding: 15px;
+        position: absolute;
+        bottom: 35px;
+        left: 28%;
+        width: 188px;
+        display: flex;
+        justify-content: space-between;
+    }
+}

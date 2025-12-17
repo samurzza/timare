@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans",sans-serif;
+}
+
+.body {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-image: url(/images/bg-stars.svg);
+    background-color: hsl(234, 17%, 12%);
+}
+
+.body img:not(.cont) {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.body h2 {
+    margin: 15% auto 0px auto;
+        width: 521px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 11px;
+}
+
+.body .titlee p{
+
+}
+
+.span {
+        font-size: small;
+            letter-spacing: 3px;
+            margin: 14px auto;
+            color: hsl(237, 18%, 59%);
+            text-align: center;
+}
+
+.body .time {
+    display: flex;
+    justify-content: space-evenly;
+    color: rgb(255, 255, 255);
+    position: relative;
+    bottom: -120px;
+    width: 50%;
+    margin-left: 25%;
+}
+
+.body .time div span {
+        width: 100%;
+            background-color: #0000004c;
+            z-index: 24;
+            height: 50%;
+            top: 0;
+            position: absolute;
+
+}
+
+
+.body .time div{
+    font-size: xxx-large;
+    width: 90px;
+    height: 95px;
+    background-color: hsl(236, 21%, 26%);
+    color: hsl(345, 95%, 68%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.body .time div::after {
+    content: "";
+    width: 4px;
+    height: 9px;
+    background-color: black;
+    position: absolute;
+    left: 0px;
+    top: 50%;
+    border-radius: 0 15px 15px 0;
+}
+
+.body .time div::before {
+    content: "";
+    width: 4px;
+    height: 9px;
+    background-color: black;
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    border-radius: 15px 0 0 15px;
+}
+
+.cont {
+    width: 25px ;
+    height: 25px ;
+    cursor: pointer;
+}
+
+.cont:hover {
+ background-color: antiquewhite;
+}
+
+.par {
+    padding: 15px;
+    position: absolute;
+    bottom: 35px;
+    left: 43%;
+    width: 188px;
+    display: flex;
+    justify-content: space-between;
+}
